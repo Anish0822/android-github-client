@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="viewModel"
+            type="com.example.githubapp.ui.gitHubDetail.GitHubDetailViewModel" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/primary">
+
+        <include
+            android:id="@+id/toolbar"
+            layout="@layout/layout_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            app:onBackButtonClick="@{viewModel::onBackClicked}" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/toolbar"
+            android:layout_marginHorizontal="@dimen/margin_16"
+            android:layout_marginTop="@dimen/margin_16"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvRepoOwner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_2"
+                android:text="@string/lbl_owner_name"
+                android:textSize="@dimen/font_12"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_8"
+                android:text="@string/lbl_description"
+                android:textSize="@dimen/font_12"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvRepoDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_2"
+                android:text="@string/app_name"
+                android:textSize="@dimen/font_14" />
+
+            <TextView
+                android:id="@+id/tvRepoLanguage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_16"
+                android:drawableLeft="@drawable/ic_language"
+                android:drawablePadding="@dimen/margin_8"
+                android:textSize="@dimen/font_14" />
+
+            <TextView
+                android:id="@+id/tvRepoStars"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_4"
+                android:drawableLeft="@drawable/ic_star"
+                android:drawablePadding="@dimen/margin_8"
+                android:textSize="@dimen/font_14" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</layout>

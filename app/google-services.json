@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "489010285828",
+    "project_id": "githubapp-eaade",
+    "storage_bucket": "githubapp-eaade.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489010285828:android:ebf1216e74c318977e9451",
+        "android_client_info": {
+          "package_name": "com.example.githubapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "489010285828-glkvpaq4ugpssc6m04gc2athpqa9fp02.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.githubapp",
+            "certificate_hash": "61b3cbdf17aba3979ecc6ced95220be09d38509f"
+          }
+        },
+        {
+          "client_id": "489010285828-3m9a6id1i23ng3q5d050ud0agaothup3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgP-n8lX3aVYg-HWRNPqITotaB0ja5yds"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "489010285828-3m9a6id1i23ng3q5d050ud0agaothup3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
