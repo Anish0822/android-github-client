@@ -1,6 +1,51 @@
 # GitHubRepoApp
 
+1.Explain the functionality:
+-> List GitHub Repositories: Displays a list of repositories fetched from the GitHub API. Users can scroll through and explore available repositories.
+-> Search Repositories: Provides a search bar to search for specific repositories by name using debounced API calls.
+-> Repository Details: Clicking on a repository displays detailed information, including the name, description, owner, language, and the number of stars.
+-> Settings: Provides a separate section for user-specific configurations (settings activity).
+-> Offline Support: Allows users to view previously fetched data offline using local caching.
+-> Google Sign-In: Supports authentication using Google accounts.
+-> Push Notifications: Integrates Firebase Cloud Messaging (FCM) for notifications.
 
+2.What Components are used in the project?
+-> Activities:
+GitHubListActivity: Displays the list of repositories.
+GitHubListSearchActivity: Handles search functionality.
+GitHubDetailActivity: Displays detailed information about a repository.
+SettingActivity: Manages application settings.
+-> ViewModels: Each activity has a corresponding ViewModel to separate business logic from UI.
+-> RecyclerView & Adapters: Used for listing repositories and managing their display.
+-> Data Binding: Facilitates binding of UI components directly to ViewModel properties.
+-> Dagger Hilt: Used for dependency injection.
+-> Retrofit & Coroutines: Manages API calls and handles asynchronous operations.
+-> Room Database: Caches repository data for offline access.
+-> FCM Integration: Sends push notifications.
+-> Custom Listeners: OnGitHubItemClickListener to handle item click events.
+-> Constants & Utils: Helps manage reusable configurations and utility methods.
+
+3.What architecture did you use and why do you think it’s best suitable?
+The project uses the MVVM (Model-View-ViewModel) architecture. Here's why:
+-> Separation of Concerns: MVVM separates the UI (View) from the business logic (ViewModel) and data sources (Model), making the code modular and maintainable.
+-> Reactive Updates: ViewModel and LiveData ensure the UI updates automatically when data changes.
+-> Testability: ViewModels are easier to test as they do not reference the View directly.
+-> Scalability: The architecture is well-suited for apps with complex UI and multiple data sources, as seen in this project.
+-> Integration with Jetpack Components: MVVM works seamlessly with Data Binding, LiveData, and ViewModel.
+
+4.How do you ensure that code is testable?
+-> Dependency Injection (DI): Using Dagger Hilt ensures that dependencies can be mocked or replaced during tests.
+-> ViewModel Testing: ViewModels are free of Android context and UI references, making them unit test-friendly.
+-> Repository Pattern: Abstracts data sources (API and local database) for better testability.
+-> Use of Interfaces: Interfaces like OnGitHubItemClickListener decouple components and facilitate mocking during tests.
+-> Debounce Implementation: The debounceSearch method is implemented to avoid redundant API calls, which simplifies testing for search functionality.
+-> Modular Design: Each feature is broken into distinct components (Activities, ViewModels, Adapters), making it easier to write unit tests for each part.
+
+Is there any way that you can automate the deployment? Wow, us and get bonus points for the task.
+-> GitLab has a powerful built-in CI/CD system that can automate deployment tasks.
+
+-> Video/screencast
+https://drive.google.com/drive/folders/1oTtcSGzzU6Anj3_ZDkHTYuWW1fiNios3
 
 ## Getting started
 
